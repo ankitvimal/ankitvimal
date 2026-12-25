@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ankitvimal
 - 🪴 I'm a B.Tech Computer Sc. & Engineering graduate.
-- 👀 I’m interested in Open Source Contribution.
+- 🧑‍🔬 Exploring new ideas and just trying to turn my personal research into reality.
 - 📫 Reach me at ankitv.dev@gmail.com
 
 <!---
